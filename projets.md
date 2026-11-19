@@ -11,7 +11,5 @@ Créer une ligne pour votre projet dans le tableau ci-dessous.
 | Noms+github | choix de package | fonction R | Learner |
 | --- | --- | --- | --- |
 | [Dan Agyapong](https://github.com/EngineerDanny) | fuser | [`fuser::fusedL2DescentGLMNet()`](https://github.com/EngineerDanny/fuser/blob/master/R/l2_fusion.R#L210) | LearnerRegrFuser |
-| [J](https://github.com/J) |
-
 
 
