@@ -12,3 +12,4 @@ Créer une ligne pour votre projet dans le tableau ci-dessous.
 | --- | --- | --- | --- |
 | [Dan Agyapong](https://github.com/EngineerDanny) | fuser | [`fuser::fusedL2DescentGLMNet()`](https://github.com/EngineerDanny/fuser/blob/master/R/l2_fusion.R#L210) | LearnerRegrFuser |
 | [Aymane Aboulhouda](https://github.com/AymaneJoestar) | L0Learn | [`L0Learn::L0Learn.cvfit()`](https://github.com/hazimehh/L0Learn) | LearnerRegrL0Learn |
+| [Jules Ponssard](https://github.com/JulesPonssard) | quantregForest | [`LearnerRegrQuantregForest::LearnerRegrQuantregForest()`](https://github.com/cran/quantregForest) | LearnerRegrQuantregForest|
