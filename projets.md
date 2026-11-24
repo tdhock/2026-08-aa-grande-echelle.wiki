@@ -1,7 +1,10 @@
 SVP écrire vos noms + utilisateur github + choix ici.
 
 * svp ne pas choisir le même Learner que quelqu’un d’autre.
-* fonction R devrait déjà exister dans un package R (vous allez seulement créer l’interface pour mlr3).
+* fonction R devrait déjà exister dans un package R (vous allez seulement créer l’interface pour mlr3), Rechercher sur https://www.r-pkg.org/ 
+* svp ne pas choisir une fonction qui existe déjà sur
+  * https://mlr-org.com/learners.html (version production de mlr3) 
+  * ni sur https://mlr3extralearners.mlr-org.com/dev/articles/learner_status.html (version développement)
 * Learner est un nom pour le Learner que vous proposer de créer.
   * LearnerRegrTonNomIci pour régression
   * LearnerClassifTonNomIci pour classification
