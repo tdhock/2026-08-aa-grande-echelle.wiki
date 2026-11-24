@@ -1,4 +1,4 @@
-SVP écrire vos noms + utilisateur github + choix ici.
+SVP écrire vos noms + utilisateur github + choix ici. (date limite en cours jeudi 26 nov)
 
 * svp ne pas choisir le même Learner que quelqu’un d’autre.
 * fonction R devrait déjà exister dans un package R (vous allez seulement créer l’interface pour mlr3), Rechercher sur https://www.r-pkg.org/ 
