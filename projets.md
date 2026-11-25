@@ -19,3 +19,4 @@ Créer une ligne pour votre projet dans le tableau ci-dessous.
 | [Gabor VERDIER](https://github.com/gaborverdier/mlr3tree) | tree | [`tree::tree()`](https://github.com/cran/tree) | LearnerClassifTree |
 | [Jordan Pawa](https://github.com/JKPawa/grflearner) | grf | [`grf::probability_forest()`](https://github.com/grf-labs/grf) | LearnerClassifGrf |
 | [Jacob Tremblay](https://github.com/jacobtremb/mlr3rlm) | MASS | [`MASS::rlm()`](https://github.com/cran/MASS) | LearnerRegrRlm |
+| [Juanel Walop](https://github.com/Juuanel/mlr3hdda) | HDclassif | [`HDclassif::hdda()`](https://github.com/cran/HDclassif) | LearnerClassifHDDA |
