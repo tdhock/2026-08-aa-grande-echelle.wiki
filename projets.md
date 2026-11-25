@@ -20,3 +20,4 @@ Créer une ligne pour votre projet dans le tableau ci-dessous.
 | [Jordan Pawa](https://github.com/JKPawa/grflearner) | grf | [`grf::probability_forest()`](https://github.com/grf-labs/grf) | LearnerClassifGrf |
 | [Jacob Tremblay](https://github.com/jacobtremb/mlr3rlm) | MASS | [`MASS::rlm()`](https://github.com/cran/MASS) | LearnerRegrRlm |
 | [Juanel Walop](https://github.com/Juuanel/mlr3hdda) | HDclassif | [`HDclassif::hdda()`](https://github.com/cran/HDclassif) | LearnerClassifHDDA |
+| [Ahmed Qais](https://github.com/ahmedqa3) | ipred | [`ipred::bagging()`](https://github.com/cran/ipred) | LearnerClassifBagging |
