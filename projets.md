@@ -22,3 +22,4 @@ Créer une ligne pour votre projet dans le tableau ci-dessous.
 | [Juanel Walop](https://github.com/Juuanel/mlr3hdda) | HDclassif | [`HDclassif::hdda()`](https://github.com/cran/HDclassif) | LearnerClassifHDDA |
 | [Ahmed Qais](https://github.com/ahmedqa3) | ipred | [`ipred::bagging()`](https://github.com/cran/ipred) | LearnerClassifBagging |
 | [Julien Bougues](https://github.com/Pat0beur) | elmNNRcpp | [`elmNNRcpp::elm()`](https://github.com/cran/elmNNRcpp) | LearnerClassifElm |
+| [Adam Guerrouani](https://github.com/AdamG-wizz/mlr3lmrob) | robustbase | [`robustbase::lmrob()`](https://github.com/cran/robustbase) | LearnerRegrLmrob |
