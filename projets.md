@@ -22,4 +22,5 @@ Créer une ligne pour votre projet dans le tableau ci-dessous.
 | [Juanel Walop](https://github.com/Juuanel/mlr3hdda) | HDclassif | [`HDclassif::hdda()`](https://github.com/cran/HDclassif) | LearnerClassifHDDA |
 | [Ahmed Qais](https://github.com/ahmedqa3/mlr3bagging) | ipred | [`ipred::bagging()`](https://github.com/cran/ipred) | LearnerClassifBagging |
 | [Julien Bougues](https://github.com/Pat0beur) | elmNNRcpp | [`elmNNRcpp::elm()`](https://github.com/cran/elmNNRcpp) | LearnerClassifElm |
-| [Adam Guerrouani](https://github.com/AdamG-wizz/mlr3lmrob) | robustbase | [`robustbase::lmrob()`](https://github.com/cran/robustbase) | LearnerRegrLmrob | [Anas Benchikhi](https://github.com/anasben0/MLR3-arulesCBA) | arulesCBA | [`arulesCBA::CBA()`](https://github.com/cran/arulesCBA) | LearnerClassifCBA |
+| [Adam Guerrouani](https://github.com/AdamG-wizz/mlr3lmrob) | robustbase | [`robustbase::lmrob()`](https://github.com/cran/robustbase) | LearnerRegrLmrob | 
+| [Anas Benchikhi](https://github.com/anasben0/MLR3-arulesCBA) | arulesCBA | [`arulesCBA::CBA()`](https://github.com/cran/arulesCBA) | LearnerClassifCBA |
