@@ -14,7 +14,7 @@ Créer une ligne pour votre projet dans le tableau ci-dessous.
 | Noms+github | choix de package | fonction R | Learner |
 | --- | --- | --- | --- |
 | [Dan Agyapong](https://github.com/EngineerDanny) | fuser | [`fuser::fusedL2DescentGLMNet()`](https://github.com/EngineerDanny/fuser/blob/master/R/l2_fusion.R#L210) | LearnerRegrFuser |
-| [Aymane Aboulhouda](https://github.com/AymaneJoestar) | L0Learn | [`L0Learn::L0Learn.cvfit()`](https://github.com/hazimehh/L0Learn) | LearnerRegrL0Learn |
+| [Aymane Aboulhouda](https://github.com/AymaneJoestar/mlr3L0Learn) | L0Learn | [`L0Learn::L0Learn.cvfit()`](https://github.com/hazimehh/L0Learn) | LearnerRegrL0Learn |
 | [Jules Ponssard](https://github.com/JulesPonssard/LearnerRegrQuantile) | quantregForest | [`LearnerRegrQuantregForest::LearnerRegrQuantregForest()`](https://github.com/cran/quantregForest) | LearnerRegrQuantregForest|
 | [Gabor VERDIER](https://github.com/gaborverdier/mlr3tree) | tree | [`tree::tree()`](https://github.com/cran/tree) | LearnerClassifTree |
 | [Jordan Pawa](https://github.com/JKPawa/grflearner) | grf | [`grf::probability_forest()`](https://github.com/grf-labs/grf) | LearnerClassifGrf |
